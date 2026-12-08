@@ -1,3 +1,1262 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#f5f8fb" />
+        <meta
+            name="description"
+            content="Sandip Begha — programmer and graphic designer from Nepal. Explore selected development projects, design experience and skills."
+        />
+        <meta name="author" content="Sandip Begha" />
+        <meta property="og:type" content="website" />
+        <meta
+            property="og:title"
+            content="Sandip Begha — Programmer & Graphic Designer"
+        />
+        <meta
+            property="og:description"
+            content="A programmer and graphic designer from Nepal, building useful digital experiences through code and visual design."
+        />
+        <meta property="og:url" content="https://sandipbeghaa.github.io/" />
+        <title>Sandip Begha — Programmer &amp; Graphic Designer</title>
+        <link rel="canonical" href="https://sandipbeghaa.github.io/" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+            rel="stylesheet"
+        />
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Person",
+                "name": "Sandip Begha",
+                "url": "https://sandipbeghaa.github.io/",
+                "jobTitle": ["Programmer", "Graphic Designer"],
+                "sameAs": [
+                    "https://github.com/sandipbeghaa",
+                    "https://www.linkedin.com/in/sandipbeghaa",
+                    "https://dribbble.com/sandipbegha"
+                ],
+                "knowsAbout": [
+                    "Python",
+                    "JavaScript",
+                    "Django",
+                    "HTML",
+                    "CSS",
+                    "Git",
+                    "Web Development",
+                    "Graphic Design"
+                ]
+            }
+        </script>
+        <style>
+            :root {
+                --paper: #f5f8fb;
+                --white: #fff;
+                --ink: #101a2b;
+                --muted: #64748b;
+                --blue: #114ded;
+                --blue-dark: #1f2b63;
+                --sky: #aad8fc;
+                --pale: #cbe8fe;
+                --line: #dce5ee;
+                --soft: #eaf3fa;
+                --max: 1160px;
+            }
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+            html {
+                scroll-behavior: smooth;
+                scroll-padding-top: 90px;
+            }
+            body {
+                font-family: "DM Sans", sans-serif;
+                background: var(--paper);
+                color: var(--ink);
+                line-height: 1.65;
+                -webkit-font-smoothing: antialiased;
+            }
+            img {
+                display: block;
+                max-width: 100%;
+            }
+            a {
+                color: inherit;
+                text-decoration: none;
+            }
+            button,
+            a {
+                -webkit-tap-highlight-color: transparent;
+            }
+            ::selection {
+                background: var(--sky);
+                color: var(--ink);
+            }
+            .wrap {
+                width: min(calc(100% - 48px), var(--max));
+                margin: auto;
+            }
+            .eyebrow {
+                display: inline-flex;
+                align-items: center;
+                gap: 10px;
+                color: var(--blue);
+                font-size: 12px;
+                font-weight: 800;
+                letter-spacing: 0.13em;
+                text-transform: uppercase;
+            }
+            .eyebrow:before {
+                content: "";
+                width: 24px;
+                height: 2px;
+                background: var(--blue);
+            }
+            .section {
+                padding: 112px 0;
+            }
+            .section-head {
+                display: flex;
+                align-items: end;
+                justify-content: space-between;
+                gap: 30px;
+                margin-bottom: 48px;
+            }
+            .section-head h2 {
+                font:
+                    800 clamp(42px, 6vw, 68px)/1.02 "Manrope",
+                    sans-serif;
+                letter-spacing: -0.065em;
+                margin-top: 14px;
+            }
+            .section-head p {
+                max-width: 430px;
+                color: var(--muted);
+                font-size: 15px;
+            }
+            .topbar {
+                position: sticky;
+                top: 0;
+                z-index: 50;
+                background: rgba(245, 248, 251, 0.9);
+                backdrop-filter: blur(16px);
+                border-bottom: 1px solid rgba(16, 26, 43, 0.08);
+            }
+            .nav {
+                height: 78px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+            }
+            .brand {
+                font:
+                    800 23px "Manrope",
+                    sans-serif;
+                letter-spacing: -0.07em;
+            }
+            .brand span {
+                color: var(--blue);
+            }
+            .navlinks {
+                display: flex;
+                align-items: center;
+                gap: 27px;
+                list-style: none;
+            }
+            .navlinks a {
+                font-size: 13px;
+                font-weight: 700;
+                color: #526176;
+                transition: color 0.2s;
+            }
+            .navlinks a:hover {
+                color: var(--blue);
+            }
+            .nav-cta {
+                padding: 11px 17px;
+                border-radius: 7px;
+                background: var(--blue);
+                color: white !important;
+            }
+            .hero {
+                padding: 76px 0 92px;
+                overflow: hidden;
+            }
+            .hero-grid {
+                display: grid;
+                grid-template-columns: 1.08fr 0.92fr;
+                align-items: center;
+                gap: 65px;
+            }
+            .hero-copy {
+                position: relative;
+                z-index: 1;
+            }
+            .availability {
+                display: inline-flex;
+                align-items: center;
+                gap: 9px;
+                padding: 8px 13px;
+                background: #e8f6ee;
+                border: 1px solid #c9ead5;
+                border-radius: 99px;
+                color: #247344;
+                font-size: 12px;
+                font-weight: 700;
+                margin-bottom: 27px;
+            }
+            .availability i {
+                width: 7px;
+                height: 7px;
+                border-radius: 50%;
+                background: #35a866;
+            }
+            h1 {
+                font:
+                    800 clamp(56px, 8vw, 100px)/0.96 "Manrope",
+                    sans-serif;
+                letter-spacing: -0.085em;
+                max-width: 700px;
+            }
+            h1 .blue {
+                color: var(--blue);
+            }
+            .hero-intro {
+                max-width: 570px;
+                margin-top: 28px;
+                color: #5c6b80;
+                font-size: 17px;
+                line-height: 1.85;
+            }
+            .actions {
+                display: flex;
+                gap: 12px;
+                flex-wrap: wrap;
+                margin-top: 31px;
+            }
+            .btn {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                min-height: 48px;
+                padding: 0 20px;
+                border: 1px solid var(--blue);
+                border-radius: 7px;
+                background: var(--blue);
+                color: white;
+                font-size: 13px;
+                font-weight: 800;
+                transition:
+                    transform 0.2s,
+                    background 0.2s;
+            }
+            .btn:hover {
+                transform: translateY(-2px);
+                background: #0b3dc8;
+            }
+            .btn.light {
+                background: transparent;
+                color: var(--ink);
+                border-color: #cbd6e2;
+            }
+            .btn.light:hover {
+                background: white;
+            }
+            .hero-visual {
+                position: relative;
+                min-width: 0;
+            }
+            .hero-photo {
+                position: relative;
+                z-index: 1;
+                width: 100%;
+                height: clamp(390px, 48vw, 570px);
+                overflow: hidden;
+                border-radius: 14px;
+                background: var(--pale);
+            }
+            .hero-photo img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                object-position: center 24%;
+            }
+            .photo-label {
+                position: absolute;
+                z-index: 2;
+                left: -24px;
+                bottom: 28px;
+                padding: 17px 20px;
+                background: white;
+                border: 1px solid var(--line);
+                border-radius: 8px;
+                box-shadow: 0 15px 45px #10213b14;
+            }
+            .photo-label strong {
+                display: block;
+                font:
+                    800 14px "Manrope",
+                    sans-serif;
+            }
+            .photo-label span {
+                color: var(--muted);
+                font-size: 11px;
+            }
+            .hero-visual:before {
+                content: "";
+                position: absolute;
+                right: -24px;
+                top: -24px;
+                width: 65%;
+                height: 65%;
+                border: 1px solid #9bcaf0;
+                border-radius: 14px;
+            }
+            .hero-note {
+                position: absolute;
+                right: -28px;
+                top: 28px;
+                z-index: 2;
+                background: var(--blue);
+                color: white;
+                padding: 13px 17px;
+                border-radius: 7px;
+                font-size: 11px;
+                font-weight: 800;
+                letter-spacing: 0.06em;
+            }
+            .ticker {
+                background: var(--blue-dark);
+                color: white;
+                padding: 18px 0;
+                overflow: hidden;
+            }
+            .ticker-inner {
+                display: flex;
+                justify-content: space-between;
+                gap: 28px;
+                flex-wrap: wrap;
+                font-size: 11px;
+                font-weight: 800;
+                letter-spacing: 0.15em;
+                text-transform: uppercase;
+            }
+            .ticker span {
+                opacity: 0.9;
+            }
+            .about-grid {
+                display: grid;
+                grid-template-columns: 0.85fr 1.15fr;
+                gap: 70px;
+                align-items: start;
+            }
+            .about-statement {
+                font:
+                    700 clamp(27px, 3.6vw, 42px)/1.25 "Manrope",
+                    sans-serif;
+                letter-spacing: -0.05em;
+            }
+            .about-body p {
+                color: var(--muted);
+                font-size: 16px;
+                line-height: 1.9;
+            }
+            .about-body p + p {
+                margin-top: 18px;
+            }
+            .about-landscape {
+                margin-top: 46px;
+                height: 360px;
+                overflow: hidden;
+                border-radius: 12px;
+                background: #dbeaf5;
+            }
+            .about-landscape img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                object-position: center 15%;
+                filter: grayscale(100%);
+            }
+            .skills {
+                background: #eaf3fa;
+            }
+            .skill-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 16px;
+            }
+            .skill {
+                padding: 27px 26px;
+                background: white;
+                border: 1px solid #dce8f1;
+                border-radius: 10px;
+                min-height: 205px;
+            }
+            .skill-num {
+                color: var(--blue);
+                font:
+                    800 12px "Manrope",
+                    sans-serif;
+                letter-spacing: 0.12em;
+            }
+            .skill h3 {
+                font:
+                    800 22px "Manrope",
+                    sans-serif;
+                letter-spacing: -0.04em;
+                margin: 19px 0 15px;
+            }
+            .tags {
+                display: flex;
+                gap: 8px;
+                flex-wrap: wrap;
+            }
+            .tags span {
+                padding: 7px 10px;
+                border-radius: 5px;
+                background: #f0f5fa;
+                color: #42536b;
+                font-size: 12px;
+                font-weight: 700;
+            }
+            .project-grid {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 18px;
+            }
+            .project {
+                position: relative;
+                min-height: 285px;
+                padding: 30px;
+                background: white;
+                border: 1px solid var(--line);
+                border-radius: 10px;
+                display: flex;
+                flex-direction: column;
+                transition:
+                    transform 0.2s,
+                    box-shadow 0.2s;
+            }
+            .project:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 18px 40px #152b4710;
+            }
+            .project-top {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                color: var(--blue);
+                font-size: 11px;
+                font-weight: 800;
+                letter-spacing: 0.1em;
+                text-transform: uppercase;
+            }
+            .project h3 {
+                font:
+                    800 28px/1.15 "Manrope",
+                    sans-serif;
+                letter-spacing: -0.05em;
+                margin-top: 30px;
+            }
+            .project p {
+                max-width: 470px;
+                color: var(--muted);
+                font-size: 14px;
+                line-height: 1.8;
+                margin-top: 14px;
+            }
+            .project .tags {
+                margin-top: 17px;
+            }
+            .project-link {
+                margin-top: auto;
+                padding-top: 25px;
+                color: var(--blue);
+                font-size: 13px;
+                font-weight: 800;
+            }
+            .design {
+                background: #101a2b;
+                color: white;
+            }
+            .design .section-head p {
+                color: #aebbd0;
+            }
+            .design-layout {
+                display: grid;
+                grid-template-columns: 0.8fr 1.2fr;
+                gap: 55px;
+                align-items: center;
+            }
+            .creative-photo {
+                height: 490px;
+                overflow: hidden;
+                border-radius: 10px;
+                background: #26364b;
+            }
+            .creative-photo img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                object-position: center 100%;
+            }
+            .design-copy h3 {
+                font:
+                    800 clamp(32px, 4vw, 48px)/1.08 "Manrope",
+                    sans-serif;
+                letter-spacing: -0.06em;
+            }
+            .design-copy p {
+                color: #aebbd0;
+                font-size: 15px;
+                line-height: 1.9;
+                margin-top: 22px;
+            }
+            .design-copy .tags {
+                margin-top: 26px;
+            }
+            .design-copy .tags span {
+                background: #1d2a40;
+                color: #dbe8f8;
+                border: 1px solid #34445d;
+            }
+            .experience {
+                border-top: 1px solid var(--line);
+            }
+            .job {
+                display: grid;
+                grid-template-columns: 190px 1fr;
+                gap: 45px;
+                padding: 30px 0;
+                border-bottom: 1px solid var(--line);
+            }
+            .job-date {
+                color: var(--muted);
+                font-size: 13px;
+                font-weight: 700;
+            }
+            .job h3 {
+                font:
+                    800 23px "Manrope",
+                    sans-serif;
+                letter-spacing: -0.04em;
+            }
+            .job .company {
+                color: var(--blue);
+                font-size: 13px;
+                font-weight: 800;
+                margin-top: 4px;
+            }
+            .job p {
+                color: var(--muted);
+                font-size: 14px;
+                margin-top: 10px;
+            }
+            .education-card {
+                padding: 35px;
+                background: white;
+                border: 1px solid var(--line);
+                border-radius: 10px;
+            }
+            .education-card h3 {
+                font:
+                    800 27px "Manrope",
+                    sans-serif;
+                letter-spacing: -0.05em;
+            }
+            .education-card .school {
+                margin-top: 7px;
+                color: var(--blue);
+                font-size: 13px;
+                font-weight: 800;
+            }
+            .education-card p {
+                margin-top: 12px;
+                color: var(--muted);
+                font-size: 14px;
+            }
+            .contact {
+                padding: 0 0 110px;
+            }
+            .contact-panel {
+                position: relative;
+                overflow: hidden;
+                padding: clamp(35px, 6vw, 70px);
+                background: #dceeff;
+                border-radius: 12px;
+            }
+            .contact-panel:after {
+                content: "";
+                position: absolute;
+                width: 330px;
+                height: 330px;
+                border: 1px solid #9fcdf5;
+                border-radius: 50%;
+                right: -100px;
+                top: -140px;
+                box-shadow:
+                    0 0 0 35px #b8dcf766,
+                    0 0 0 70px #b8dcf744;
+            }
+            .contact-panel h2 {
+                position: relative;
+                z-index: 1;
+                max-width: 700px;
+                font:
+                    800 clamp(44px, 6vw, 72px)/1 "Manrope",
+                    sans-serif;
+                letter-spacing: -0.07em;
+            }
+            .contact-panel p {
+                position: relative;
+                z-index: 1;
+                max-width: 570px;
+                color: #53667d;
+                margin-top: 20px;
+                font-size: 15px;
+                line-height: 1.8;
+            }
+            .contact-panel .actions {
+                position: relative;
+                z-index: 1;
+            }
+            footer {
+                border-top: 1px solid var(--line);
+                padding: 25px 0;
+            }
+            .foot {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 20px;
+            }
+            .foot p,
+            .foot-links a {
+                font-size: 12px;
+                color: var(--muted);
+            }
+            .foot-links {
+                display: flex;
+                gap: 18px;
+                flex-wrap: wrap;
+            }
+            .foot-links a:hover {
+                color: var(--blue);
+            }
+            a:focus-visible {
+                outline: 3px solid var(--sky);
+                outline-offset: 3px;
+            }
+            @media (max-width: 900px) {
+                .hero-grid {
+                    gap: 38px;
+                }
+                .hero-photo {
+                    height: 440px;
+                }
+                .about-grid {
+                    gap: 40px;
+                }
+                .design-layout {
+                    gap: 35px;
+                }
+                .navlinks {
+                    gap: 15px;
+                }
+                .navlinks a {
+                    font-size: 12px;
+                }
+            }
+            @media (max-width: 700px) {
+                .wrap {
+                    width: min(calc(100% - 32px), var(--max));
+                }
+                .nav {
+                    height: 66px;
+                }
+                .navlinks {
+                    display: none;
+                }
+                .section {
+                    padding: 78px 0;
+                }
+                .section-head {
+                    display: block;
+                    margin-bottom: 35px;
+                }
+                .section-head p {
+                    margin-top: 15px;
+                }
+                .hero {
+                    padding: 48px 0 65px;
+                }
+                .hero-grid {
+                    grid-template-columns: 1fr;
+                    gap: 36px;
+                }
+                h1 {
+                    font-size: clamp(54px, 14vw, 76px);
+                }
+                .hero-intro {
+                    font-size: 15px;
+                    margin-top: 20px;
+                }
+                .hero-photo {
+                    height: 430px;
+                    width: 88%;
+                    margin-left: auto;
+                }
+                .hero-visual:before {
+                    right: 0;
+                    top: -14px;
+                    width: 78%;
+                    height: 72%;
+                }
+                .hero-note {
+                    right: -2px;
+                    top: 18px;
+                }
+                .photo-label {
+                    left: 0;
+                    bottom: 20px;
+                }
+                .ticker-inner {
+                    justify-content: flex-start;
+                    gap: 18px;
+                }
+                .about-grid {
+                    grid-template-columns: 1fr;
+                    gap: 22px;
+                }
+                .about-landscape {
+                    height: 240px;
+                    margin-top: 28px;
+                }
+                .skill-grid,
+                .project-grid {
+                    grid-template-columns: 1fr;
+                }
+                .skill {
+                    min-height: 0;
+                }
+                .project {
+                    min-height: 265px;
+                }
+                .design-layout {
+                    grid-template-columns: 1fr;
+                    gap: 30px;
+                }
+                .creative-photo {
+                    height: 420px;
+                    width: min(100%, 360px);
+                }
+                .job {
+                    grid-template-columns: 1fr;
+                    gap: 8px;
+                }
+                .education-card {
+                    padding: 27px;
+                }
+                .contact {
+                    padding-bottom: 75px;
+                }
+                .foot {
+                    align-items: flex-start;
+                    flex-direction: column;
+                }
+            }
+            @media (prefers-reduced-motion: reduce) {
+                html {
+                    scroll-behavior: auto;
+                }
+                *,
+                *:before,
+                *:after {
+                    transition: none !important;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header class="topbar">
+            <div class="wrap nav">
+                <a class="brand" href="#home" aria-label="Sandip Begha home"
+                    >sandip<span>.</span></a
+                >
+                <nav aria-label="Main navigation">
+                    <ul class="navlinks">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#design">Design</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li>
+                            <a class="nav-cta" href="#contact">Let's talk</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero" id="home">
+                <div class="wrap hero-grid">
+                    <div class="hero-copy">
+                        <div class="availability">
+                            <i></i> Programmer &amp; Graphic Designer · Nepal
+                        </div>
+                        <p class="eyebrow">A little about what I do</p>
+                        <h1>
+                            Code with logic.<br /><span class="blue"
+                                >Design with intent.</span
+                            >
+                        </h1>
+                        <p class="hero-intro">
+                            I'm Sandip Begha — a graphic designer growing into
+                            software development. I combine visual thinking with
+                            Python, JavaScript and web technologies to build
+                            useful, thoughtful digital experiences.
+                        </p>
+                        <div class="actions">
+                            <a class="btn" href="#projects"
+                                >Explore my work ↗</a
+                            >
+                            <a class="btn light" href="#contact"
+                                >Get in touch</a
+                            >
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="hero-note">DESIGN × DEVELOPMENT</div>
+                        <figure class="hero-photo">
+                            <img
+                                src="assets/images/sandip-begha-profile-picture.jpg"
+                                alt="Sandip Begha wearing a teal jacket"
+                                width="900"
+                                height="1125"
+                                fetchpriority="high"
+                            />
+                        </figure>
+                        <div class="photo-label">
+                            <strong>Sandip Begha</strong
+                            ><span>Programmer · Graphic Designer</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="ticker" aria-label="Areas of focus">
+                <div class="wrap ticker-inner">
+                    <span>Python</span><span>✳</span><span>JavaScript</span
+                    ><span>✳</span> <span>Web Development</span><span>✳</span
+                    ><span>Visual Design</span><span>✳</span><span>Nepal</span>
+                </div>
+            </div>
+
+            <section class="section" id="about">
+                <div class="wrap">
+                    <div class="section-head">
+                        <div>
+                            <span class="eyebrow"
+                                >01 / The person behind the work</span
+                            >
+                            <h2>About me<span class="blue">.</span></h2>
+                        </div>
+                        <p>
+                            A creative background, a technical mindset, and a
+                            continuous commitment to learning by building.
+                        </p>
+                    </div>
+                    <div class="about-grid">
+                        <h3 class="about-statement">
+                            I enjoy turning complex ideas into clear, useful and
+                            well-crafted experiences.
+                        </h3>
+                        <div class="about-body">
+                            <p>
+                                I have professional experience as a graphic
+                                designer, working with visual communication,
+                                layouts, branding and digital content. That
+                                experience shaped how I approach hierarchy,
+                                detail and the way people understand
+                                information.
+                            </p>
+                            <p>
+                                Alongside design, I am developing my programming
+                                skills with Python, JavaScript, HTML and CSS,
+                                and learning Django for backend web development.
+                                I focus on practical exercises and projects that
+                                strengthen my fundamentals.
+                            </p>
+                            <p>
+                                My goal is to grow into a capable software
+                                developer and combine engineering discipline
+                                with the visual perspective I bring from design.
+                            </p>
+                        </div>
+                    </div>
+                    <figure class="about-landscape">
+                        <img
+                            src="assets/images/sandip-begha-prayer-flag.jpg"
+                            alt="Sandip Begha outdoors in Nepal"
+                            width="1600"
+                            height="700"
+                            loading="lazy"
+                        />
+                    </figure>
+                </div>
+            </section>
+
+            <section class="section skills" id="skills">
+                <div class="wrap">
+                    <div class="section-head">
+                        <div>
+                            <span class="eyebrow">02 / What I work with</span>
+                            <h2>
+                                Skills &amp; tools<span class="blue">.</span>
+                            </h2>
+                        </div>
+                        <p>
+                            A developing toolkit across programming, web
+                            technologies and visual design.
+                        </p>
+                    </div>
+                    <div class="skill-grid">
+                        <article class="skill">
+                            <span class="skill-num">01 — DEVELOPMENT</span>
+                            <h3>Programming</h3>
+                            <div class="tags">
+                                <span>Python</span><span>JavaScript</span
+                                ><span>HTML</span><span>CSS</span
+                                ><span>Django · Learning</span>
+                            </div>
+                        </article>
+                        <article class="skill">
+                            <span class="skill-num">02 — WORKFLOW</span>
+                            <h3>Tools</h3>
+                            <div class="tags">
+                                <span>VS Code</span><span>Git</span
+                                ><span>GitHub</span><span>Command Line</span>
+                            </div>
+                        </article>
+                        <article class="skill">
+                            <span class="skill-num">03 — CREATIVE</span>
+                            <h3>Visual design</h3>
+                            <div class="tags">
+                                <span>Photoshop</span><span>Illustrator</span
+                                ><span>Lightroom</span><span>After Effects</span
+                                ><span>Branding</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="projects">
+                <div class="wrap">
+                    <div class="section-head">
+                        <div>
+                            <span class="eyebrow"
+                                >03 / Learning by building</span
+                            >
+                            <h2>
+                                Selected projects<span class="blue">.</span>
+                            </h2>
+                        </div>
+                        <p>
+                            Practical work in progress. Each project is an
+                            opportunity to improve problem-solving and
+                            implementation skills.
+                        </p>
+                    </div>
+                    <div class="project-grid">
+                        <article class="project">
+                            <div class="project-top">
+                                <span>Python · Desktop app</span><span>01</span>
+                            </div>
+                            <h3>Live Inventory Manager</h3>
+                            <p>
+                                A Python and Tkinter desktop application concept
+                                for managing inventory through a graphical user
+                                interface.
+                            </p>
+                            <div class="tags">
+                                <span>Python</span><span>Tkinter</span>
+                            </div>
+                            <a
+                                class="project-link"
+                                href="https://github.com/sandipbeghaa"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >Explore GitHub repositories ↗</a
+                            >
+                        </article>
+                        <article class="project">
+                            <div class="project-top">
+                                <span>Python · Data handling</span
+                                ><span>02</span>
+                            </div>
+                            <h3>Expense Tracker</h3>
+                            <p>
+                                A Python application for recording and managing
+                                expenses, with local data persistence using
+                                JSON.
+                            </p>
+                            <div class="tags">
+                                <span>Python</span><span>JSON</span
+                                ><span>Tkinter</span>
+                            </div>
+                            <a
+                                class="project-link"
+                                href="https://github.com/sandipbeghaa"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >Explore GitHub repositories ↗</a
+                            >
+                        </article>
+                        <article class="project">
+                            <div class="project-top">
+                                <span>Python · CLI</span><span>03</span>
+                            </div>
+                            <h3>Terminal To-Do App</h3>
+                            <p>
+                                A command-line task manager for adding,
+                                completing and deleting tasks stored in a JSON
+                                file.
+                            </p>
+                            <div class="tags">
+                                <span>Python</span><span>JSON</span>
+                            </div>
+                            <a
+                                class="project-link"
+                                href="https://github.com/sandipbeghaa"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >Explore GitHub repositories ↗</a
+                            >
+                        </article>
+                        <article class="project">
+                            <div class="project-top">
+                                <span>Web · Portfolio</span><span>04</span>
+                            </div>
+                            <h3>Personal Portfolio</h3>
+                            <p>
+                                This portfolio brings together my development
+                                journey, professional design background and
+                                selected work.
+                            </p>
+                            <div class="tags">
+                                <span>HTML</span><span>CSS</span
+                                ><span>GitHub Pages</span>
+                            </div>
+                            <a
+                                class="project-link"
+                                href="https://github.com/sandipbeghaa/sandipbeghaa.github.io"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >View source code ↗</a
+                            >
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section design" id="design">
+                <div class="wrap">
+                    <div class="section-head">
+                        <div>
+                            <span class="eyebrow"
+                                >04 / My creative foundation</span
+                            >
+                            <h2>
+                                Design background<span style="color: #aad8fc"
+                                    >.</span
+                                >
+                            </h2>
+                        </div>
+                        <p>
+                            Visual communication has shaped the way I think
+                            about digital products and user experiences.
+                        </p>
+                    </div>
+                    <div class="design-layout">
+                        <figure class="creative-photo">
+                            <img
+                                src="assets/images/sandip-begha-graphic-designer.jpg"
+                                alt="Sandip Begha creative portrait in a brown jacket"
+                                width="900"
+                                height="1125"
+                                loading="lazy"
+                            />
+                        </figure>
+                        <div class="design-copy">
+                            <h3>
+                                Making ideas visible — and experiences easier to
+                                understand.
+                            </h3>
+                            <p>
+                                My professional design experience includes
+                                creating visual content, layouts and promotional
+                                materials. It taught me to pay attention to
+                                composition, typography, visual hierarchy and
+                                consistency.
+                            </p>
+                            <p>
+                                I now bring that perspective into my programming
+                                journey: thinking not only about whether
+                                something works, but also whether it is clear
+                                and usable.
+                            </p>
+                            <div class="tags">
+                                <span>Graphic Design</span><span>Photoshop</span
+                                ><span>Illustrator</span><span>Lightroom</span
+                                ><span>After Effects</span
+                                ><span>Visual Communication</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="experience">
+                <div class="wrap">
+                    <div class="section-head">
+                        <div>
+                            <span class="eyebrow"
+                                >05 / Professional journey</span
+                            >
+                            <h2>Experience<span class="blue">.</span></h2>
+                        </div>
+                        <p>
+                            Professional experience in graphic design and
+                            digital creative work.
+                        </p>
+                    </div>
+                    <div class="experience">
+                        <article class="job">
+                            <div class="job-date">Mar 2025 — Mar 2026</div>
+                            <div>
+                                <h3>Graphic Designer</h3>
+                                <div class="company">Codeyard</div>
+                                <p>
+                                    Worked on graphic design and visual content
+                                    for digital projects.
+                                </p>
+                            </div>
+                        </article>
+                        <article class="job">
+                            <div class="job-date">Feb 2024 — Feb 2025</div>
+                            <div>
+                                <h3>Graphic Designer</h3>
+                                <div class="company">
+                                    Arya Digital Production
+                                </div>
+                                <p>
+                                    Worked on visual design and digital creative
+                                    materials.
+                                </p>
+                            </div>
+                        </article>
+                        <article class="job">
+                            <div class="job-date">Aug 2023 — Feb 2024</div>
+                            <div>
+                                <h3>Trainee</h3>
+                                <div class="company">Daraz</div>
+                                <p>
+                                    Gained professional experience in a digital
+                                    business environment.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="education">
+                <div class="wrap">
+                    <div class="section-head">
+                        <div>
+                            <span class="eyebrow"
+                                >06 / Academic background</span
+                            >
+                            <h2>Education<span class="blue">.</span></h2>
+                        </div>
+                    </div>
+                    <article class="education-card">
+                        <h3>Bachelor of Arts in Social Work</h3>
+                        <div class="school">Triton International College</div>
+                        <p>Major electives: Social Work and Psychology.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="contact" id="contact">
+                <div class="wrap">
+                    <div class="contact-panel">
+                        <span class="eyebrow">07 / Start a conversation</span>
+                        <h2>Have an idea?<br />Let's make it useful.</h2>
+                        <p>
+                            For development opportunities, design projects or
+                            professional conversations, feel free to reach out.
+                        </p>
+                        <div class="actions">
+                            <a class="btn" href="mailto:sandipbeghaa@gmail.com"
+                                >Email me ↗</a
+                            >
+                            <a
+                                class="btn light"
+                                href="https://www.linkedin.com/in/sandipbeghaa"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >LinkedIn ↗</a
+                            >
+                            <a
+                                class="btn light"
+                                href="https://github.com/sandipbeghaa"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >GitHub ↗</a
+                            >
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="wrap foot">
+                <p>© 2026 Sandip Begha. Built with intention.</p>
+                <div class="foot-links">
+                    <a
+                        href="https://github.com/sandipbeghaa"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >GitHub</a
+                    >
+                    <a
+                        href="https://www.linkedin.com/in/sandipbeghaa"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >LinkedIn</a
+                    >
+                    <a
+                        href="https://dribbble.com/sandipbegha"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Dribbble</a
+                    >
+                    <a href="#home">Back to top ↑</a>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
 <!DOCTYPE html>
 <html lang="en">
 
